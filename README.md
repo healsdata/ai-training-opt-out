@@ -32,3 +32,4 @@ Known tags and settings suggested to opt out of having your content used for AI 
 * [TDM Reservation Protocol (TDMRep)](https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240202/)
 * [The AI opt-out checklist (Privacy Toggles)](https://privacytoggles.com/checklist/), dated, vendor-sourced steps for consumer app training toggles, including ChatGPT.
 * [pissoffAI](https://pissoffai.com) - Free tool that opts a website out of AI training: blocks known AI training crawlers, publishes robots.txt, ai.txt and TDMRep signals, and adds noai headers to images.
+* [Vetter AI Shield](https://vetter.sh/blocklist/ai-shield/) - Free IP list for restricting AI traffic at the firewall or web server, refreshed daily.
