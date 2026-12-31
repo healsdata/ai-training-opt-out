@@ -55,6 +55,18 @@ Disallow: /
 User-agent: ChatGPT-User
 Disallow: /
 
+# AI Search Crawler
+# https://support.claude.com/en/articles/8896518
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+# AI Assistant
+# https://support.claude.com/en/articles/8896518
+
+User-agent: Claude-User
+Disallow: /
+
 # Undocumented AI Agent
 # https://darkvisitors.com/agents/claude-web
 
